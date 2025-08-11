@@ -1,0 +1,27 @@
+.SummaryDisplay{
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.SummaryDisplay h2{
+    /* margin-top: 25px; */
+    font-size: 20px;
+    font-weight: 450;
+}
+
+.SummaryDisplay p{
+    max-width: 900px;
+    width: 100%;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: rgb(248, 248, 248);
+    border-radius: 10px;
+    line-height: 1.7;
+    text-align: justify;
+}
